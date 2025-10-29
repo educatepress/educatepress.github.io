@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <link rel="preload" as="image" href="./0mockup.jp.png">
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>『20代で考える 将来妊娠で困らないための選択』｜公式紹介ページ</title>
+  <meta name="description" content="生殖医療専門医が、20代・30代の女性に今から知ってほしい“24の医学的事実”をやさしく解説。将来、妊娠で困らないための自己理解とライフプランをサポートします。" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="『20代で考える 将来妊娠で困らないための選択』｜公式紹介ページ">
+  <meta property="og:description" content="生殖医療専門医が、20代・30代の女性に今から知ってほしい“24の医学的事実”をやさしく解説。将来、妊娠で困らないための自己理解とライフプランをサポートします。">
+  <meta property="og:image" content="0mockup2日本語.png">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="data:,">
+  <style>
+    :root{
+      --bg:#FFFBF7; --ink:#574540; --muted:#8C7A75; --acc:#B35E76; --acc-2:#D6859B;
+      --card:#FDEFF1; --ring:rgba(179,94,118,.35);
+      --max:1040px; --radius:16px; --shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+      font-family:ui-sans-serif,system-ui,-apple-system,"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,Arial,sans-serif; line-height:1.75}
+    a{color:var(--acc); text-decoration:none} a:hover{text-decoration:underline}
+    img{max-width:100%; height:auto; display:block}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
+    /* HERO */
+    .hero{display:grid; gap:28px; align-items:center; grid-template-columns: 1fr; padding: 40px 0}
+    .hero .cover{justify-self:center}
+    .hero h1{font-size: clamp(24px, 3.5vw, 40px); line-height:1.25; margin:0 0 6px}
+    .hero .sub{color:var(--muted); font-weight:600; margin-bottom:12px}
+    .hero .lead{font-size: clamp(15px, 2.2vw, 18px);}
+    .btns{display:flex; gap:12px; flex-wrap:wrap; margin-top:16px}
+    .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 18px; border-radius:999px; background:var(--acc); color:#fff; border:2px solid var(--acc); box-shadow: var(--shadow); cursor:pointer}
+    .btn.secondary{background:#fff; color:var(--acc); border-color:var(--acc)}
+    .btn:focus{outline:3px solid var(--ring)}
+    /* GENERIC */
+    .sec{padding:56px 0}
+    .sec.alt{background:#fff}
+    .sec h2{font-size: clamp(20px, 2.8vw, 28px); margin:0 0 14px}
+    .para{max-width: 76ch}
+    .small{font-size:.92rem; color:var(--muted)}
+    .hr{height:1px; background:#eee; margin:24px 0}
+    .panel{background:#fff; border-radius:var(--radius); box-shadow:var(--shadow); padding:28px}
+    /* BENEFIT GRID */
+    .grid-2{display:grid; grid-template-columns:1fr; gap:18px; align-items:stretch}
+    .benefit-grid{grid-auto-rows:1fr}
+    .benefit-grid > .panel{height:100%}
+    /* BEFORE-AFTER ROWS */
+    .ba{display:flex; flex-direction:column; gap:14px}
+    .ba-row{display:grid; grid-template-columns: 1fr 48px 1fr; gap:12px; align-items:center; background:#fff; border-radius:12px; box-shadow:var(--shadow); padding:16px 18px}
+    .ba-col{white-space:pre-line}
+    .ba-arrow{display:flex; align-items:center; justify-content:center; font-size:30px; line-height:1; color:#B35E76; font-weight:800}
+    /* FLYER (image-only preview) */
+    .flyer-card{ display:flex; flex-direction:column; gap:16px; max-width:440px; justify-self:end }
+    .thumb-box{ position:relative; border-radius:12px; overflow:hidden; box-shadow:var(--shadow); background:#fff; height:300px }
+    .thumb-box a{ position:absolute; inset:0; display:block }
+    .thumb-box img{ width:100%; height:100%; object-fit:contain; background:#fff }
+    .center{display:flex; justify-content:center}
+    /* NOTES */
+    .cards{display:grid; grid-template-columns: 1fr; gap:16px}
+    .card{background:#fff; border-radius:var(--radius); box-shadow:var(--shadow); padding:0; display:flex; flex-direction:column; min-height:100%; overflow:hidden}
+    .thumb{width:100%; height:176px; object-fit:cover; background:#f3f3f3}
+    .card-body{padding:16px; display:flex; flex-direction:column; gap:10px; flex:1}
+    .card h3{margin:0; font-size:18px; line-height:1.3; min-height:3.0em; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+    .desc{flex:1; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:3.1em}
+    /* PROFILE + META (combined) */
+
+    /* AUTHOR GRID (photo + meta on top row, bio spans full width below) */
+    .author-grid{
+      display:grid; gap:24px; align-items:start;
+      grid-template-columns:1fr; grid-template-areas:
+        "photo"
+        "meta"
+        "bio";
+    }
+    .a-photo{ grid-area: photo; }
+    .a-meta{ grid-area: meta; }
+    .a-bio{ grid-area: bio; }
+    @media (min-width:1101px){
+      .author-grid{
+        grid-template-columns: 1.1fr .9fr;
+        grid-template-areas:
+          "photo meta"
+          "bio   bio";
+      }
+    }
+
+    .two-col-one{display:grid; grid-template-columns:1fr; gap:24px; align-items:start}
+    .avatar-wrap{width: 220px; height: 220px; border-radius: 50%; overflow:hidden; box-shadow: 0 8px 20px rgba(0,0,0,.12); margin-bottom:14px}
+    .avatar{width:100%; height:100%; object-fit:cover; object-position:50% 18%}
+    .meta-list{line-height:1.65}
+    .meta-item{margin:4px 0}
+    /* OVERVIEW FIGURES */
+    .overview-figs{display:grid; grid-template-columns:1fr; gap:14px; margin-top:12px}
+    figure{margin:0} figcaption{font-size:.9rem; color:#8C7A75; margin-top:6px}
+    /* LAYOUT TWEAKS */
+    /* バランス調整：幅が中程度のときは縦並び、幅が広いときは2カラム */
+    @media (min-width:880px) and (max-width:1100px){
+      .two-col-one{grid-template-columns:1fr}
+    }
+    @media (min-width:1101px){
+      .hero{grid-template-columns: 420px 1fr}
+      .grid-2.benefit-grid{grid-template-columns:1.3fr .7fr}
+      .cards{grid-template-columns: repeat(3,1fr)}
+      .two-col-one{grid-template-columns: 1.1fr .9fr}
+      .overview-figs{grid-template-columns:1fr 1fr}
+    }
+  </style>
+<style>
+
+    /* AUTHOR: widen bio line length while keeping good readability */
+    #author .a-bio .para{ max-width: 68ch; }
+    @media (min-width:1101px){
+      #author .a-bio .para{ max-width: 78ch; }
+      #author .a-meta .meta-list{ max-width: 54ch; }
+    }
+
+</style>
+<style>
+
+/* AUTHOR: make bio span to the same inner margins as the left side */
+@media (min-width:1101px){
+  #author .a-bio .para{ max-width: none; }
+}
+
+</style>
+
+<style>
+.lang-tabs{position:fixed;top:10px;right:16px;z-index:9999;display:flex;gap:8px}
+.lang-tabs a{padding:6px 10px;border:1px solid #ddd;border-radius:999px;background:#fff;
+  text-decoration:none;font-size:14px;line-height:1;color:#444}
+.lang-tabs a.active{background:#222;color:#fff;border-color:#222}
+@media (max-width:680px){ .lang-tabs{top:8px; right:8px} .lang-tabs a{font-size:13px;padding:5px 9px} }
+</style>
+
+
+<style>
+/* === JP LP Upgrades (2025-10-29) === */
+/* Amazon-like star color */
+.amazon-stars{color:#FFA41C}
+/* Reviews grid */
+#trust .reviews{display:grid;grid-template-columns:1fr;gap:12px}
+#trust .reviews .card{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:14px;padding:12px 14px;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+/* Floating CTA: right-bottom white bubble only */
+#sticky-cta{position:fixed;right:24px;bottom:24px;z-index:9999;display:none;opacity:0;transition:opacity .4s ease-in-out;pointer-events:none}
+#sticky-cta.visible{display:block;opacity:1}
+#sticky-cta .cta-bubble{pointer-events:auto;display:flex;align-items:center;gap:8px;width:4cm;background:#fff;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.18);padding:9px 12px;text-decoration:none;transition:transform .25s ease, box-shadow .25s ease}
+#sticky-cta .cta-bubble:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(0,0,0,.22)}
+#sticky-cta .mini-cover{width:36px;height:auto;border-radius:8px;display:block}
+#sticky-cta .cta-label{font-weight:700;color:#B35E76;font-size:15px;white-space:nowrap}
+@media (prefers-reduced-motion: reduce){
+  #sticky-cta{transition:none}
+  #sticky-cta .cta-bubble{transition:none}
+}
+</style>
+
+
+<style>
+/* === CTA Emphasis Upgrade (subtle pulse + ring) === */
+.sticky-cta .cta-bubble{
+  width:4.2cm; /* a bit wider for visibility */
+  position:relative;
+  border:1px solid rgba(255,164,28,.35); /* faint Amazon-star colored ring */
+  background:
+    radial-gradient(ellipse at center, rgba(255,164,28,.10), transparent 60%) /* warm glow */,
+    #fff;
+  background-blend-mode:normal;
+}
+.sticky-cta .cta-bubble::after{
+  content:"";
+  position:absolute; inset:-6px;
+  border-radius:999px;
+  box-shadow:0 0 0 0 rgba(255,164,28,.18);
+  animation:pulseGlow 2.4s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes pulseGlow{
+  0%   { box-shadow:0 0 0 0 rgba(255,164,28,.18); }
+  70%  { box-shadow:0 0 0 10px rgba(255,164,28,0); }
+  100% { box-shadow:0 0 0 0 rgba(255,164,28,0); }
+}
+@media (prefers-reduced-motion: reduce){
+  .sticky-cta .cta-bubble::after{ animation:none; }
+}
+</style>
+
+</head>
+<body>
+<div class="lang-tabs">
+  <a href="book-landing-ja-fixed-v8.html" class="active" aria-current="page">日本語</a>
+  <a href="book-landing-en-mixed-fixed4style-v3-FIXED-v15.html">English</a>
+</div>
+  <!-- HERO -->
+  <header class="wrap hero">
+    <div class="cover">
+      <img src="./0mockup.jp.png" alt="書影：20代で考える 将来妊娠で困らないための選択">
+    </div>
+    <div>
+      <p class="sub">生殖医療専門医がやさしく解説</p>
+      <h1>『20代で考える<br>将来妊娠で困らないための選択』</h1>
+      <p class="lead">今の自分を大切にすることが、未来の「選択肢」を増やす。<br>20代・30代の女性が“今から知っておくべき”24の医学的事実を一冊に。</p>
+      <div class="btns">
+        <a class="btn" href="https://amzn.to/3X0yF3v" target="_blank" rel="noopener" target="_blank" rel="noopener noreferrer">日本語版を読む</a>
+        <a class="btn secondary" href="https://amzn.to/4ofHlPS" target="_blank" rel="noopener" target="_blank" rel="noopener noreferrer">English Edition</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- REVIEWS -->
+  <section class="wrap sec" id="trust">
+    <div class="panel">
+      <h2>読者レビュー</h2>
+      <div class="reviews">
+        <div class="card">
+          <strong><span class="amazon-stars">★★★★★</span> 5.0 — 「将来のために、今知りたい情報がまとまっている」</strong>（2025年6月・Amazonレビュー）<br>
+          医学的な根拠に基づきながらも読みやすい。図解が多く、忙しくても1テーマ10分で読み進められます。20〜30代で妊娠はまだ先という人にも、今できることが明確になりました。
+        </div>
+        <div class="card">
+          <strong><span class="amazon-stars">★★★★★</span> 5.0 — 「専門医の視点と温かさが伝わる一冊」</strong>（2025年5月・Amazonレビュー）<br>
+          事実の羅列ではなく、医師の臨床経験がにじむ解説で安心して読めました。自分の体を知り、前向きな選択をするための良い相棒になります。
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <main>
+    <!-- ABOUT -->
+    <section class="wrap sec alt" id="about">
+      <div class="panel">
+        <h2>この本について</h2>
+        <p class="para">妊娠・出産は、夫婦にとって大きなライフイベント。将来、子どもを望むなら――本書の正しい知識が、あなたのライフプランに“今”から具体性を与えます。妊娠は「今の自分」から続くストーリー。体はどう変わる？ タイミングはどう考える？ 自分やパートナーと向き合う大切な時間を促します。</p>
+        <p class="para">現場の産婦人科医が、知っていると差がつく24の医学的事実を、やさしく、読みやすく整理。正しい知識があれば、自分にとって良い選択を行動に変えられる。――そんな一歩を後押しする一冊です。</p>
+      </div>
+    </section>
+
+    <!-- BENEFITS + FLYER -->
+    <section class="wrap sec" id="benefits">
+      <h2>この本を読んでこう変わる。</h2>
+      <div class="grid-2 benefit-grid">
+        <!-- Left: three horizontal rows (no labels) -->
+        <div class="panel">
+          <div class="ba">
+            <div class="ba-row">
+              <div class="ba-col">妊娠はいつでもできると思っていた</div>
+              <div class="ba-arrow">➜</div>
+              <div class="ba-col">妊娠の適齢期は<strong>個人差が大きい</strong>ことがわかった。</div>
+            </div>
+            <div class="ba-row">
+              <div class="ba-col">将来への不安を漠然と抱えている</div>
+              <div class="ba-arrow">➜</div>
+              <div class="ba-col"><strong>自分の体を客観的に知る</strong>ことで、<br>ライフプランをイメージすることができた。</div>
+            </div>
+            <div class="ba-row">
+              <div class="ba-col">インターネットに情報はあるが、必要な情報が多く散らばっていて系統的に学びづらい</div>
+              <div class="ba-arrow">➜</div>
+              <div class="ba-col">最低限必要な<strong>医学的な事実を24項目に厳選</strong>して、<br>イラストを交えて解説。</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: image-only flyer preview (only download centered) -->
+        <div class="panel flyer-card">
+          <div class="thumb-box">
+            <img src="flyer-thumb.png" alt="本のフライヤー（全体縮小プレビュー）">
+            <a href="フライヤー.pdf" target="_blank" rel="noopener" aria-label="フライヤーPDFを新しいタブで開く"></a>
+          </div>
+          <div class="center">
+            <a class="btn secondary" href="フライヤー.pdf" download>PDFをダウンロード</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOC + Overview Figures -->
+    <section class="wrap sec alt" id="toc">
+      <div class="panel">
+        <h2>内容の全体像（章立て）</h2>
+        <p class="para"><strong>4章構成で、“女性の一生”を通して学べる内容です。</strong></p>
+        <ul style="padding-left:1.3em; margin:0 0 8px">
+          <li><strong>第1章</strong>　将来を選ぶための基本知識</li>
+          <li><strong>第2章</strong>　自分の体を守るための知識</li>
+          <li><strong>第3章</strong>　妊娠するための知識</li>
+          <li><strong>第4章</strong>　不妊治療の基礎と選択肢</li>
+          <li><strong>付録</strong>　早発卵巣不全・PCOS・ブライダルチェック</li>
+        </ul>
+        <div class="overview-figs">
+          <figure>
+            <img src="APlus_2.jpg" alt="理想の将来を選択するための知識（事実1〜12の図版）">
+            <figcaption>理想の将来を選択するための知識（事実1〜12）</figcaption>
+          </figure>
+          <figure>
+            <img src="APlus_3.jpg" alt="妊娠と不妊治療のための知識（事実13〜24の図版）">
+            <figcaption>妊娠と不妊治療のための知識（事実13〜24）</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- AUTHOR + META (photo & meta side-by-side; bio spans full width below) -->
+    <section class="wrap sec alt" id="author">
+      <div class="panel">
+        <div class="author-grid">
+          <!-- Photo -->
+          <div class="a-photo">
+            <h2 style="margin:0 0 10px">著者プロフィール</h2>
+            <div class="avatar-wrap"><img class="avatar" src="250403kz_0002.JPG" alt="著者写真：佐藤琢磨"></div>
+          </div>
+
+          <!-- Book meta (to the right of photo on wide screens) -->
+          <div class="a-meta">
+            <h2 style="margin:0 0 10px">書誌情報</h2>
+            <div class="meta-list" style="max-width:60ch">
+              <div class="meta-item"><strong>タイトル：</strong>『20代で考える 将来妊娠で困らないための選択』</div>
+              <div class="meta-item"><strong>著者：</strong>佐藤琢磨（Takuma Sato, MD, PhD）</div>
+              <div class="meta-item"><strong>出版：</strong>2025年4月</div>
+              <div class="meta-item"><strong>出版社：</strong>Kindle Direct Publishing</div>
+              <div class="meta-item"><strong>フォーマット：</strong>ペーパーバック版・Kindle版</div>
+              <div class="meta-item"><strong>内容：</strong>医学的な24の事実を厳選し、女性のライフプランを支える一冊。</div>
+            </div>
+          </div>
+
+          <!-- Profile text (placed below both on the 2nd row, spanning full width) -->
+          <div class="a-bio">
+            <div class="para" style="margin-top:0">
+              <p style="margin:0 0 8px"><strong>医師　佐藤 琢磨（Takuma Sato, MD, PhD）</strong></p>
+              <p style="margin:0 0 8px">日本生殖医学会認定・生殖医療専門医。不妊治療の臨床と研究に従事し、患者教育にも注力。「note」「Instagram」で正確な医療知識をやさしく発信している。</p>
+              <p style="margin:0 0 8px">1986年生まれ。2011年東京慈恵会医科大学卒業、日本赤十字社医療センターで初期研修を経て、同大学産婦人科学講座に入局。附属病院にて12年間勤務し、2025年4月より表参道ARTクリニックに入職。</p>
+              <p style="margin:0">大学病院では<strong>早発卵巣不全（POI）</strong>の臨床研究で博士号を取得（AMHの早期低下により40歳未満で閉経に至る人が約3.5%とされる疾患）。現在はヘルスケア分野とも連携し、女性の健康に関する正しい情報をわかりやすく届けている。<strong>早めのAMH検査を起点に、自分のからだを知り、確かな情報で前向きな選択を。</strong>病院に行く前の段階でこそ知ってほしいことがある――その思いで本書を執筆。</p>
+            </div>
+            <p class="small">📝 note：<a href="https://note.com/famous_cosmos408" target="_blank" rel="noopener">https://note.com/famous_cosmos408</a><br>
+            📷 Instagram：<a href="https://www.instagram.com/dr.sato_fertility/?locale=ja_JP" target="_blank" rel="noopener">@dr.sato_fertility</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- NOTES -->
+    <section class="wrap sec" id="notes">
+      <h2>関連note記事</h2>
+      <div class="cards">
+        <article class="card">
+          <img class="thumb" src="https://assets.st-note.com/production/uploads/images/184173771/rectangle_large_type_2_f24907bccd86a833160d1d1f1aa58627.jpeg?width=1200" alt="不妊治療と仕事の両立の現実（サムネイル）">
+          <div class="card-body">
+            <h3><a href="https://note.com/famous_cosmos408/n/n6bcf9f9897a3?sub_rt=share_sb" target="_blank" rel="noopener">不妊治療と仕事の両立の現実</a></h3>
+            <p class="small desc">キャリアと治療を両立させるための現場の課題と希望。</p>
+            <p><a href="https://note.com/famous_cosmos408/n/n6bcf9f9897a3?sub_rt=share_sb" target="_blank" rel="noopener">記事を読む →</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://assets.st-note.com/production/uploads/images/178146733/rectangle_large_type_2_c5777ee592a1c24e5df3862cc8b5aee1.jpeg?width=1200" alt="幸せな人生とは 生殖医療専門医の視点（サムネイル）">
+          <div class="card-body">
+            <h3><a href="https://note.com/famous_cosmos408/n/nfebab758114f?sub_rt=share_sb" target="_blank" rel="noopener">幸せな人生とは　生殖医療専門医の視点</a></h3>
+            <p class="small desc">生殖医療の現場から見える「幸福」と「選択」の本質。</p>
+            <p><a href="https://note.com/famous_cosmos408/n/nfebab758114f?sub_rt=share_sb" target="_blank" rel="noopener">記事を読む →</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://assets.st-note.com/production/uploads/images/178237946/rectangle_large_type_2_16f6b54bebe07405eadd8dba31a87fd6.jpg?width=1200" alt="Self-awareness を通じて将来像を実現（サムネイル）">
+          <div class="card-body">
+            <h3><a href="https://note.com/famous_cosmos408/n/n87f7814b4ff0?sub_rt=share_sb" target="_blank" rel="noopener">Self-awarenessを通じて全ての人が思い描いた将来像を実現できる世界を。</a></h3>
+            <p class="small desc">自己理解を深め、主体的に人生を選択できる社会をめざして。</p>
+            <p><a href="https://note.com/famous_cosmos408/n/n87f7814b4ff0?sub_rt=share_sb" target="_blank" rel="noopener">記事を読む →</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="wrap sec" id="cta">
+      <div class="panel" style="text-align:center">
+        <h2>“将来の自分”のために、今日の数ページから。</h2>
+        <p class="small">スマホで3分から読めるKindle版。医師が書いた“安心できる医療知識”。</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn" href="https://amzn.to/3X0yF3v" target="_blank" rel="noopener" target="_blank" rel="noopener noreferrer">日本語版を読む</a>
+          <a class="btn secondary" href="https://amzn.to/4ofHlPS" target="_blank" rel="noopener" target="_blank" rel="noopener noreferrer">English Edition</a>
+        </div>
+        <div class="hr"></div>
+        <p class="small" style="margin:0">© Educate Press</p>
+      </div>
+    </section>
+  </main>
+
+<div id="sticky-cta">
+  <a href="https://amzn.to/3X0yF3v" class="cta-bubble" target="_blank" rel="noopener noreferrer" aria-label="Amazonで日本語版を開く（新しいタブ）" target="_blank" rel="noopener noreferrer">
+    <img src="./0mockup.jp.png" alt="書影" class="mini-cover" loading="lazy" decoding="async">
+    <span class="cta-label">Get it now</span>
+  </a>
+</div>
+<script>
+(function(){
+  let shown=false;
+  const el=document.getElementById('sticky-cta');
+  function onScroll(){
+    const y=window.scrollY||document.documentElement.scrollTop;
+    if(y>600 && !shown){el.classList.add('visible'); shown=true;}
+    else if(y<400 && shown){el.classList.remove('visible'); shown=false;}
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+})();
+</script>
+
+</body>
+</html>
